@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HBD ALYAK!!!</title>
+
+<!-- IMPORT FONT -->
+<link
+  href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap"
+  rel="stylesheet"
+/>
+
+<style>
+body{
+    text-align:center;
+    background-color: plum;
+    font-family: 'Pixelify Sans', sans-serif;
+}
+
+h1 {
+    font-size: 60px;
+    color: #555;
+    text-shadow: 0 0 10px pink, 0 0 20px pink;
+    animation: pop 1s ease;
+}
+
+#mainTitle {
+    font-size: 50px;
+    margin-bottom: 8px;
+}
+
+#subTitle {
+    font-size: 18=px;
+    color: #555;
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+    <h1 style="font-size: 60px;">Happy Birthday, Alyak!</h1>
+
+    <img id="kue" src="kue_nyala.gif" onclick="padamkanLilin()">
+
+   <p style="font-size: 25px; color: #555;">
+  Make a wish & tiup lilinnya Al! (klik kue)
+</p>
+</div>
+
+<script>
+let sudahPadam = false;
+
+function padamkanLilin() {
+    if (!sudahPadam) {
+        document.getElementById("kue").src = "kue_mati.gif";
+        sudahPadam = true;
+    }
+}
+</script>
+
+</body>
+</html>
